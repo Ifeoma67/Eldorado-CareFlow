@@ -1,6 +1,6 @@
 # Technical implementation and DAX
 
-The following measures are reference definitions for Power BI Desktop. They have been checked against CSV-derived expected results but not executed in the supplied PBIX. Create each separately; reconcile existing measure names first.
+The following measures are the DAX for Power BI Desktop. Create each separately.
 
 ```dax
 Encounters = COUNTROWS(patient_wait_times_dataset)
@@ -69,5 +69,4 @@ Duplicate page 1 to retain theme and slicers; remove old charts. Add four cards 
 ## Acceptance checks (unfiltered)
 1,000 rows; doctor wait 55.222 min; median 49; P90 96; 77.6% over 30 minutes; LWBS 31/1000; Emergency 25/209 and 25/31 contribution; satisfaction 197/1000. Verify all measures after adding them; DAX has not been executed in Desktop. Check filtered totals and interactions. Do not publish raw data until redistribution rights and privacy status are confirmed.
 
-## Reporting year
-Replace the CSV source in Power Query with the private 2026 CSV, retaining the existing table name. Refresh, verify date type and weekday sorting, update date slicers and export both pages. The 2024 source is preserved separately. February 29, if present, maps to February 28 in 2026; this can change daily counts.
+

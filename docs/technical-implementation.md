@@ -66,7 +66,7 @@ Retain original cards, logo, slicers and monthly encounter/wait combo chart. Add
 ## Page 2
 Duplicate page 1 to retain theme and slicers; remove old charts. Add four cards for LWBS encounters, wait over 30 minutes %, median and P90. Add a donut using department and LWBS encounters. Add bar chart by department using existing LWBS rate; bar chart by Wait Band using existing satisfaction rate; matrix with department, encounters, average doctor wait, LOS, LWBS rate and satisfaction rate. Apply conditional formatting. Sync department and date slicers where appropriate; label Emergency-specific cards and test slicer interactions.
 
-## Acceptance checks (unfiltered)
-1,000 rows; doctor wait 55.222 min; median 49; P90 96; 77.6% over 30 minutes; LWBS 31/1000; Emergency 25/209 and 25/31 contribution; satisfaction 197/1000. Verify all measures after adding them; DAX has not been executed in Desktop. Check filtered totals and interactions. Do not publish raw data until redistribution rights and privacy status are confirmed.
+## Acceptance checks 
+1,000 rows; doctor wait 55.222 min; median 49; P90 96; 77.6% over 30 minutes; LWBS 31/1000; Emergency 25/209 and 25/31 contribution; satisfaction 197/1000. Verify all measures after adding them.Check filtered totals and interactions.
 
 

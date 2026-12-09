@@ -28,9 +28,9 @@ The 30-minute waiting and 2% LWBS benchmarks are scenario-specific, not NHS nati
 ## Report design
 **Page 1 — Patient flow and waiting times**: KPI cards, department comparison, monthly trends, arrival-time heatmap and care-stage analysis.
 
-![User-created Power BI dashboard before date refresh](images/dashboard-01-refresh-preview.png)
+![Power BI dashboard 1 ](images/dashboard-01-refresh-preview.png)
 
-[2026 refresh reference preview](images/dashboard-01-refresh-preview.png) — static, not a native export.
+[ PowerBi dashboard 2](images/dashboard-02-refresh-preview.png) 
 
 **Page 2 — Operational performance and patient experience**: proposed drill-down into wait distribution, LWBS concentration, departmental matrix and satisfaction by wait band. The following are data-driven Power BI dashboards.
 
